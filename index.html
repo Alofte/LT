@@ -1,0 +1,2337 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="راهنمای کامل آماده‌سازی برای آزمایش خون | نکات ناشتایی، تغذیه، زمان‌بندی و چک‌لیست کامل برای دریافت نتایج دقیق">
+    <meta name="keywords" content="آزمایش خون, ناشتایی قبل از آزمایش, آزمایش چربی خون, تست کورتیزول">
+    <title>راهنمای جامع آماده‌سازی برای آزمایش خون | نکات ضروری</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #7c3aed;
+            --accent-color: #10b981;
+            --danger-color: #ef4444;
+            --warning-color: #f59e0b;
+            --dark-color: #1e293b;
+            --light-color: #f8fafc;
+            --gray-color: #64748b;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.12);
+            --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+            --shadow-lg: 0 10px 25px rgba(0,0,0,0.15);
+            --shadow-xl: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background: linear-gradient(to bottom, #f0f9ff 0%, #ffffff 100%);
+            color: var(--dark-color);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-md);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .navbar.scrolled {
+            box-shadow: var(--shadow-lg);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .logo i {
+            font-size: 2rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-1);
+            transition: width 0.3s;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-color);
+        }
+
+        .burger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        .burger span {
+            width: 25px;
+            height: 3px;
+            background: var(--dark-color);
+            transition: all 0.3s;
+            border-radius: 3px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: var(--gradient-1);
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,165.3C1248,149,1344,107,1392,85.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+            background-size: cover;
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            background: rgba(255,255,255,0.2);
+            padding: 1.5rem 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 900;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Table of Contents */
+        .toc {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            margin: 3rem 0;
+            box-shadow: var(--shadow-lg);
+            border-right: 5px solid var(--primary-color);
+        }
+
+        .toc h2 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .toc-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        .toc-list li a {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem;
+            background: var(--light-color);
+            border-radius: 10px;
+            text-decoration: none;
+            color: var(--dark-color);
+            transition: all 0.3s;
+        }
+
+        .toc-list li a:hover {
+            background: var(--gradient-1);
+            color: white;
+            transform: translateX(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .toc-list li a i {
+            font-size: 1.2rem;
+        }
+
+        /* Section */
+        .section {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 3rem 0;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 200px;
+            height: 200px;
+            background: var(--gradient-1);
+            opacity: 0.05;
+            border-radius: 50%;
+            transform: translate(50%, -50%);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: var(--dark-color);
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid var(--primary-color);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .section-title i {
+            font-size: 2.5rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-subtitle {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin: 2rem 0 1rem;
+            font-weight: 600;
+        }
+
+        /* Table Styles */
+        .custom-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 2rem 0;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .custom-table thead {
+            background: var(--gradient-1);
+            color: white;
+        }
+
+        .custom-table th {
+            padding: 1.25rem;
+            text-align: right;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .custom-table tbody tr {
+            background: white;
+            transition: all 0.3s;
+        }
+
+        .custom-table tbody tr:nth-child(even) {
+            background: var(--light-color);
+        }
+
+        .custom-table tbody tr:hover {
+            background: #e0f2fe;
+            transform: scale(1.01);
+            box-shadow: var(--shadow-md);
+        }
+
+        .custom-table td {
+            padding: 1.25rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        /* Alert Boxes */
+        .alert {
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            box-shadow: var(--shadow-md);
+            animation: slideIn 0.5s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .alert i {
+            font-size: 1.5rem;
+            margin-top: 0.25rem;
+        }
+
+        .alert-info {
+            background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+            border-right: 4px solid var(--primary-color);
+            color: #1e40af;
+        }
+
+        .alert-success {
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+            border-right: 4px solid var(--accent-color);
+            color: #065f46;
+        }
+
+        .alert-warning {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-right: 4px solid var(--warning-color);
+            color: #92400e;
+        }
+
+        .alert-danger {
+            background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+            border-right: 4px solid var(--danger-color);
+            color: #991b1b;
+        }
+
+        /* Checklist */
+        .checklist {
+            background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            box-shadow: var(--shadow-md);
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            margin: 0.75rem 0;
+            background: white;
+            border-radius: 10px;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .checklist-item:hover {
+            transform: translateX(-10px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .checkbox {
+            width: 25px;
+            height: 25px;
+            border: 3px solid var(--accent-color);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+
+        .checklist-item:hover .checkbox {
+            background: var(--accent-color);
+        }
+
+        .checklist-item:hover .checkbox i {
+            color: white;
+        }
+
+        .checkbox i {
+            color: var(--accent-color);
+            font-size: 1rem;
+        }
+
+        /* Code Block */
+        .code-block {
+            background: #1e293b;
+            color: #94a3b8;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            overflow-x: auto;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+        }
+
+        .code-block::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            left: 0;
+            height: 35px;
+            background: #334155;
+            border-radius: 15px 15px 0 0;
+        }
+
+        .code-block::after {
+            content: '';
+            position: absolute;
+            top: 12px;
+            right: 15px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #ef4444;
+            box-shadow: 20px 0 0 #f59e0b, 40px 0 0 #10b981;
+        }
+
+        .code-block pre {
+            margin-top: 35px;
+            direction: ltr;
+            text-align: left;
+        }
+
+        .code-block code {
+            font-family: 'Courier New', monospace;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+            margin: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            right: 50%;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: var(--gradient-1);
+        }
+
+        .timeline-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .timeline-content {
+            width: 45%;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s;
+        }
+
+        .timeline-content:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            text-align: left;
+        }
+
+        .timeline-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .timeline-icon {
+            position: absolute;
+            right: 50%;
+            transform: translateX(50%);
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Cards Grid */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s;
+            border-top: 4px solid var(--primary-color);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--gradient-1);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .card:hover::before {
+            opacity: 0.05;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--dark-color);
+            margin-bottom: 1rem;
+        }
+
+        .card-text {
+            color: var(--gray-color);
+            line-height: 1.6;
+        }
+
+        /* FAQ Section */
+        .faq-container {
+            margin: 3rem 0;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 15px;
+            margin: 1rem 0;
+            box-shadow: var(--shadow-md);
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--dark-color);
+            transition: all 0.3s;
+        }
+
+        .faq-question:hover {
+            background: var(--light-color);
+        }
+
+        .faq-question i {
+            transition: transform 0.3s;
+            color: var(--primary-color);
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s;
+            padding: 0 1.5rem;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 1.5rem;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        /* Stats Cards */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            text-align: center;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: var(--gradient-1);
+            opacity: 0.1;
+            border-radius: 50%;
+            transform: translate(30%, -30%);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .stat-card-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .stat-card:nth-child(1) .stat-card-icon {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .stat-card:nth-child(2) .stat-card-icon {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .stat-card:nth-child(3) .stat-card-icon {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .stat-card-number {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: var(--dark-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-card-label {
+            color: var(--gray-color);
+            font-size: 1rem;
+        }
+
+        /* Food Grid */
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .food-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .food-item.allowed {
+            border-color: var(--accent-color);
+        }
+
+        .food-item.forbidden {
+            border-color: var(--danger-color);
+        }
+
+        .food-item:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .food-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .food-label {
+            font-weight: 600;
+            color: var(--dark-color);
+        }
+
+        /* Progress Bar */
+        .progress-bar {
+            background: #e2e8f0;
+            height: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+            margin: 1rem 0;
+            position: relative;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: var(--gradient-1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            transition: width 1s ease;
+        }
+
+        /* Tags */
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .tag {
+            background: var(--gradient-1);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s;
+        }
+
+        .tag:hover {
+            transform: scale(1.1);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Newsletter */
+        .newsletter {
+            background: var(--gradient-1);
+            color: white;
+            padding: 4rem 2rem;
+            border-radius: 20px;
+            margin: 3rem 0;
+            text-align: center;
+            box-shadow: var(--shadow-xl);
+        }
+
+        .newsletter h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .newsletter-form {
+            max-width: 500px;
+            margin: 2rem auto;
+            display: flex;
+            gap: 1rem;
+        }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+
+        .newsletter-btn {
+            padding: 1rem 2rem;
+            background: white;
+            color: var(--primary-color);
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+
+        .newsletter-btn:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-color);
+            color: white;
+            padding: 4rem 2rem 2rem;
+            margin-top: 5rem;
+        }
+
+        .footer-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin: 0.75rem 0;
+        }
+
+        .footer-section a {
+            color: #94a3b8;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+
+        .social-link:hover {
+            background: var(--primary-color);
+            transform: translateY(-5px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #94a3b8;
+        }
+
+        /* Scroll to Top Button */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-1);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: var(--shadow-lg);
+            transition: all 0.3s;
+            z-index: 999;
+        }
+
+        .scroll-top:hover {
+            transform: scale(1.1);
+        }
+
+        .scroll-top.show {
+            display: flex;
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .nav-menu {
+                position: fixed;
+                right: -100%;
+                top: 70px;
+                flex-direction: column;
+                background: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: var(--shadow-lg);
+                padding: 2rem;
+            }
+
+            .nav-menu.active {
+                right: 0;
+            }
+
+            .burger {
+                display: flex;
+            }
+
+            .timeline::before {
+                right: 20px;
+            }
+
+            .timeline-item {
+                flex-direction: column !important;
+                align-items: flex-start;
+            }
+
+            .timeline-content {
+                width: calc(100% - 60px);
+                margin-right: 60px;
+            }
+
+            .timeline-icon {
+                right: 20px;
+                transform: translateX(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .section {
+                padding: 2rem 1.5rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+
+            .custom-table {
+                font-size: 0.9rem;
+            }
+
+            .custom-table th,
+            .custom-table td {
+                padding: 0.75rem 0.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 1rem;
+            }
+
+            .hero {
+                padding: 4rem 1rem;
+            }
+
+            .toc-list {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            .navbar,
+            .newsletter,
+            .footer,
+            .scroll-top {
+                display: none;
+            }
+
+            .section {
+                page-break-inside: avoid;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-microscope"></i>
+                <span>راهنمای آزمایش</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">صفحه اصلی</a></li>
+                <li><a href="#tests">آزمایش‌ها</a></li>
+                <li><a href="#faq">سوالات متداول</a></li>
+                <li><a href="#contact">تماس با ما</a></li>
+            </ul>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content" data-aos="fade-up">
+            <h1>راهنمای جامع آماده‌سازی برای آزمایش خون</h1>
+            <p>نکات ضروری قبل از مراجعه به آزمایشگاه | راهنمای کامل برای دریافت نتایج دقیق</p>
+            <div class="hero-stats">
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <span class="stat-number">70%</span>
+                    <span class="stat-label">تصمیمات پزشکی</span>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <span class="stat-number">2B+</span>
+                    <span class="stat-label">آزمایش سالانه</span>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <span class="stat-number">30%</span>
+                    <span class="stat-label">خطای آماده‌سازی</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Alert Box -->
+        <div class="alert alert-info" data-aos="fade-up">
+            <i class="fas fa-info-circle"></i>
+            <div>
+                <strong>آیا می‌دانستید؟</strong> عدم آماده‌سازی صحیح قبل از آزمایش خون می‌تواند نتایج را تا 20% تحریف کند. در این راهنما همه چیز را یاد می‌گیرید!
+            </div>
+        </div>
+
+        <!-- Table of Contents -->
+        <div class="toc" data-aos="fade-up">
+            <h2><i class="fas fa-list"></i> فهرست مطالب</h2>
+            <ul class="toc-list">
+                <li><a href="#lipid-profile"><i class="fas fa-vial"></i> آزمایش چربی خون</a></li>
+                <li><a href="#cortisol"><i class="fas fa-clock"></i> تست کورتیزول</a></li>
+                <li><a href="#b12-folate"><i class="fas fa-pills"></i> ویتامین B12 و فولات</a></li>
+                <li><a href="#pregnancy-tests"><i class="fas fa-baby"></i> تست‌های بارداری</a></li>
+                <li><a href="#iron-studies"><i class="fas fa-magnet"></i> آزمایش آهن</a></li>
+                <li><a href="#faq"><i class="fas fa-question-circle"></i> سوالات متداول</a></li>
+            </ul>
+        </div>
+
+        <!-- Lipid Profile Section -->
+        <section class="section" id="lipid-profile" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-vial"></i>
+                آزمایش چربی خون (Lipid Profile)
+            </h2>
+
+            <h3 class="section-subtitle">چرا این آزمایش مهم است؟</h3>
+            <p>آزمایش پروفایل چربی برای <strong>تشخیص بیماری‌های قلبی-عروقی</strong> و <strong>کنترل کلسترول</strong> ضروری است و می‌تواند از حملات قلبی پیشگیری کند.</p>
+
+            <h3 class="section-subtitle">✅ چک‌لیست آماده‌سازی</h3>
+            <table class="custom-table">
+                <thead>
+                    <tr>
+                        <th>زمان</th>
+                        <th>اقدام لازم</th>
+                        <th>توضیحات</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>2-3 هفته قبل</strong></td>
+                        <td>رژیم غذایی پایدار</td>
+                        <td>از تغییرات ناگهانی در رژیم خودداری کنید</td>
+                    </tr>
+                    <tr>
+                        <td><strong>12-14 ساعت قبل</strong></td>
+                        <td>ناشتایی کامل</td>
+                        <td>فقط آب بنوشید</td>
+                    </tr>
+                    <tr>
+                        <td><strong>شب قبل</strong></td>
+                        <td>پرهیز از غذاهای چرب</td>
+                        <td>شام سبک بخورید</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="alert alert-success">
+                <i class="fas fa-lightbulb"></i>
+                <div>
+                    <strong>💡 نکته طلایی:</strong> آخرین وعده غذایی شما باید ساعت 8 شب باشد و آزمایش را صبح روز بعد انجام دهید.
+                </div>
+            </div>
+
+            <h3 class="section-subtitle">❌ ممنوعیت‌ها</h3>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-times"></i></div>
+                    <span>چای و قهوه</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-times"></i></div>
+                    <span>آب میوه و نوشابه</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-times"></i></div>
+                    <span>سیگار</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-times"></i></div>
+                    <span>ورزش سنگین</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cortisol Test Section -->
+        <section class="section" id="cortisol" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-clock"></i>
+                آزمایش کورتیزول سرم (Cortisol Test)
+            </h2>
+
+            <h3 class="section-subtitle">انواع نمونه‌گیری</h3>
+
+            <div class="cards-grid">
+                <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card-icon"><i class="fas fa-random"></i></div>
+                    <h3 class="card-title">کورتیزول تصادفی</h3>
+                    <p class="card-text">نمونه‌گیری در هر زمانی - آماده‌سازی خاصی لازم نیست</p>
+                </div>
+
+                <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card-icon"><i class="fas fa-sun"></i></div>
+                    <h3 class="card-title">کورتیزول صبحگاهی</h3>
+                    <div class="code-block">
+                        <pre><code>⏰ ساعت: 8:00 صبح
+📊 انتظار: بالاترین سطح
+🎯 هدف: ارزیابی غدد فوق کلیوی</code></pre>
+                    </div>
+                </div>
+
+                <div class="card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="card-icon"><i class="fas fa-moon"></i></div>
+                    <h3 class="card-title">کورتیزول عصرگاهی</h3>
+                    <div class="code-block">
+                        <pre><code>⏰ ساعت: 4:00 بعدازظهر
+📊 انتظار: کاهش طبیعی
+🎯 هدف: بررسی ریتم شبانه‌روزی</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="section-subtitle">📝 آزمایش کورتیزول ادراری</h3>
+            <table class="custom-table">
+                <thead>
+                    <tr>
+                        <th>نوع نمونه</th>
+                        <th>روش جمع‌آوری</th>
+                        <th>مدت زمان</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ادرار 24 ساعته</strong></td>
+                        <td>جمع‌آوری کل ادرار</td>
+                        <td>24 ساعت</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ادرار صبحگاهی</strong></td>
+                        <td>اولین ادرار صبح</td>
+                        <td>یکبار</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="alert alert-warning">
+                <i class="fas fa-exclamation-triangle"></i>
+                <div>
+                    <strong>⚠️ هشدار:</strong> استرس می‌تواند سطح کورتیزول را افزایش دهد. سعی کنید آرام باشید.
+                </div>
+            </div>
+        </section>
+
+        <!-- B12 & Folate Section -->
+        <section class="section" id="b12-folate" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-pills"></i>
+                آزمایش ویتامین B12 و فولات
+            </h2>
+
+            <h3 class="section-subtitle">آماده‌سازی ساده</h3>
+            <table class="custom-table">
+                <thead>
+                    <tr>
+                        <th>آیتم</th>
+                        <th>وضعیت</th>
+                        <th>جزئیات</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ناشتایی</strong></td>
+                        <td>⭐ توصیه می‌شود</td>
+                        <td>12-14 ساعت</td>
+                    </tr>
+                    <tr>
+                        <td><strong>الزام</strong></td>
+                        <td>❌ خیر</td>
+                        <td>می‌توانید غیرناشتا هم انجام دهید</td>
+                    </tr>
+                    <tr>
+                        <td><strong>نوشیدنی</strong></td>
+                        <td>✅ فقط آب</td>
+                        <td>سایر نوشیدنی‌ها ممنوع</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 class="section-subtitle">🎯 چه کسانی نیاز به این آزمایش دارند؟</h3>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-check"></i></div>
+                    <span>افراد با کم‌خونی</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-check"></i></div>
+                    <span>گیاه‌خواران</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-check"></i></div>
+                    <span>افراد بالای 50 سال</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-check"></i></div>
+                    <span>بیماران دیابتی (مصرف‌کنندگان متفورمین)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pregnancy Tests Section -->
+        <section class="section" id="pregnancy-tests" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-baby"></i>
+                تست‌های دوران بارداری
+            </h2>
+
+            <h3 class="section-subtitle">تست Dual Marker و Triple Marker</h3>
+            
+            <div class="alert alert-info">
+                <i class="fas fa-bell"></i>
+                <div>
+                    <strong>🔔 یادآوری:</strong> این آزمایش‌ها معمولاً در <strong>هفته 15-20 بارداری</strong> انجام می‌شوند.
+                </div>
+            </div>
+
+            <h4>📄 مدارک لازم</h4>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-check"></i></div>
+                    <span>سونوگرافی اخیر</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-check"></i></div>
+                    <span>سن و تاریخ تولد مادر</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-check"></i></div>
+                    <span>تاریخچه پزشکی کامل</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-check"></i></div>
+                    <span>هفته دقیق بارداری</span>
+                </div>
+            </div>
+
+            <h3 class="section-subtitle">🍬 تست‌های تحمل گلوکز در بارداری</h3>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-hourglass-half"></i></div>
+                    <h3 class="card-title">تست غربالگری 1 ساعته (50 گرم)</h3>
+                    <div class="alert alert-success">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>مزایا:</strong><br>
+                            + نیازی به ناشتایی ندارد<br>
+                            + در هر ساعتی قابل انجام<br>
+                            + مدت زمان: 1.5 ساعت
+                        </div>
+                    </div>
+                    <h4>مراحل انجام:</h4>
+                    <ol style="margin-right: 1.5rem; line-height: 2;">
+                        <li>مراجعه به آزمایشگاه (هر زمانی)</li>
+                        <li>نوشیدن محلول گلوکز</li>
+                        <li>استراحت 1 ساعت</li>
+                        <li>گرفتن نمونه خون</li>
+                    </ol>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-hourglass"></i></div>
+                    <h3 class="card-title">تست تشخیصی 3 ساعته (100 گرم)</h3>
+                    <table class="custom-table">
+                        <thead>
+                            <tr>
+                                <th>مرحله</th>
+                                <th>زمان</th>
+                                <th>توضیحات</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>آماده‌سازی</strong></td>
+                                <td>3 روز قبل</td>
+                                <td>رژیم غذایی عادی بدون محدودیت</td>
+                            </tr>
+                            <tr>
+                                <td><strong>ناشتایی</strong></td>
+                                <td>8 ساعت</td>
+                                <td>شب قبل از آزمایش</td>
+                            </tr>
+                            <tr>
+                                <td><strong>نمونه اول</strong></td>
+                                <td>ساعت 0</td>
+                                <td>قبل از نوشیدن گلوکز</td>
+                            </tr>
+                            <tr>
+                                <td><strong>نمونه دوم</strong></td>
+                                <td>ساعت 1</td>
+                                <td>پس از نوشیدن محلول</td>
+                            </tr>
+                            <tr>
+                                <td><strong>نمونه سوم</strong></td>
+                                <td>ساعت 2</td>
+                                <td>ادامه نمونه‌گیری</td>
+                            </tr>
+                            <tr>
+                                <td><strong>نمونه چهارم</strong></td>
+                                <td>ساعت 3</td>
+                                <td>آخرین نمونه</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="alert alert-warning">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>⏳ نکته زمانی:</strong> حتماً 4 ساعت وقت آزاد برای این آزمایش در نظر بگیرید.
+                        </div>
+                    </div>
+
+                    <h4>🎒 چیزهایی که باید همراه ببرید:</h4>
+                    <div class="checklist">
+                        <div class="checklist-item">
+                            <div class="checkbox"><i class="fas fa-check"></i></div>
+                            <span>📱 موبایل یا کتاب (برای سرگرمی)</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox"><i class="fas fa-check"></i></div>
+                            <span>💧 آب (فقط آب!)</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox"><i class="fas fa-check"></i></div>
+                            <span>🧥 لباس راحت</span>
+                        </div>
+                        <div class="checklist-item">
+                            <div class="checkbox"><i class="fas fa-check"></i></div>
+                            <span>🍎 میان‌وعده (برای بعد از آزمایش)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Iron Studies Section -->
+        <section class="section" id="iron-studies" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-magnet"></i>
+                آزمایش وضعیت آهن (Iron Studies)
+            </h2>
+
+            <h3 class="section-subtitle">📊 اطلاعات مورد نیاز</h3>
+            <table class="custom-table">
+                <thead>
+                    <tr>
+                        <th>اطلاعات</th>
+                        <th>ضروری</th>
+                        <th>دلیل</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>سن</strong></td>
+                        <td>✅</td>
+                        <td>تأثیر بر مقادیر طبیعی</td>
+                    </tr>
+                    <tr>
+                        <td><strong>سابقه انتقال خون</strong></td>
+                        <td>✅</td>
+                        <td>تأثیر مستقیم بر نتایج</td>
+                    </tr>
+                    <tr>
+                        <td><strong>داروهای مصرفی</strong></td>
+                        <td>⭐</td>
+                        <td>مکمل‌های آهن را ذکر کنید</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 class="section-subtitle">💡 توصیه‌های مهم</h3>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-check"></i></div>
+                    <span>✅ نیازی به ناشتایی نیست</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-check"></i></div>
+                    <span>⚠️ مکمل آهن را 24 ساعت قبل قطع کنید</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-check"></i></div>
+                    <span>📅 بهترین زمان: صبح‌ها</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Food Guide Section -->
+        <section class="section" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-utensils"></i>
+                راهنمای تغذیه قبل از آزمایش
+            </h2>
+
+            <h3 class="section-subtitle">✅ غذاهای مجاز (شب قبل)</h3>
+            <div class="food-grid">
+                <div class="food-item allowed" data-aos="zoom-in">
+                    <div class="food-icon">🍚</div>
+                    <div class="food-label">برنج + مرغ کبابی</div>
+                </div>
+                <div class="food-item allowed" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="food-icon">🥗</div>
+                    <div class="food-label">سالاد سبزیجات</div>
+                </div>
+                <div class="food-item allowed" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="food-icon">🍞</div>
+                    <div class="food-label">نان + پنیر کم‌چرب</div>
+                </div>
+                <div class="food-item allowed" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="food-icon">🥛</div>
+                    <div class="food-label">ماست کم‌چرب</div>
+                </div>
+            </div>
+
+            <h3 class="section-subtitle">❌ غذاهای ممنوع</h3>
+            <div class="food-grid">
+                <div class="food-item forbidden" data-aos="zoom-in">
+                    <div class="food-icon">🍔</div>
+                    <div class="food-label">فست‌فود</div>
+                </div>
+                <div class="food-item forbidden" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="food-icon">🍕</div>
+                    <div class="food-label">پیتزا</div>
+                </div>
+                <div class="food-item forbidden" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="food-icon">🍗</div>
+                    <div class="food-label">غذاهای سرخ‌شده</div>
+                </div>
+                <div class="food-item forbidden" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="food-icon">🍰</div>
+                    <div class="food-label">شیرینی و دسر</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="section" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-calendar-alt"></i>
+                برنامه‌ریزی زمانی نمونه
+            </h2>
+            <p style="text-align: center; margin-bottom: 2rem; font-size: 1.1rem;">
+                مثال: آزمایش چربی خون برای روز شنبه ساعت 8 صبح
+            </p>
+
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3>چهارشنبه - تمام روز</h3>
+                        <p>شروع رژیم غذایی پایدار و عادی</p>
+                    </div>
+                    <div class="timeline-icon"><i class="fas fa-calendar-day"></i></div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3>جمعه - 8:00 شب</h3>
+                        <p>آخرین وعده غذایی (شام سبک و بدون چربی)</p>
+                    </div>
+                    <div class="timeline-icon"><i class="fas fa-moon"></i></div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3>جمعه - 8:00 شب به بعد</h3>
+                        <p>شروع ناشتایی - فقط آب مجاز است</p>
+                    </div>
+                    <div class="timeline-icon"><i class="fas fa-glass-water"></i></div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3>شنبه - 7:30 صبح</h3>
+                        <p>حرکت به سمت آزمایشگاه</p>
+                    </div>
+                    <div class="timeline-icon"><i class="fas fa-car"></i></div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3>شنبه - 8:00 صبح</h3>
+                        <p>انجام آزمایش خون</p>
+                    </div>
+                    <div class="timeline-icon"><i class="fas fa-syringe"></i></div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3>شنبه - 8:30 صبح</h3>
+                        <p>پایان ناشتایی - صبحانه کامل! 🎉</p>
+                    </div>
+                    <div class="timeline-icon"><i class="fas fa-check-circle"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Common Mistakes Section -->
+        <section class="section" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-exclamation-triangle"></i>
+                اشتباهات رایج که باید اجتناب کنید
+            </h2>
+
+            <div class="cards-grid">
+                <div class="card" data-aos="flip-left">
+                    <div class="card-icon" style="color: var(--danger-color);"><i class="fas fa-times-circle"></i></div>
+                    <h3 class="card-title">اشتباه: آب هم نخوردن</h3>
+                    <p class="card-text"><strong style="color: var(--accent-color);">✓ درست:</strong> آب بنوشید، باعث راحت‌تر گرفتن خون می‌شود</p>
+                </div>
+
+                <div class="card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="card-icon" style="color: var(--danger-color);"><i class="fas fa-times-circle"></i></div>
+                    <h3 class="card-title">اشتباه: ناشتایی بیش از حد</h3>
+                    <p class="card-text"><strong style="color: var(--accent-color);">✓ درست:</strong> ناشتایی بیش از 16 ساعت می‌تواند نتایج را تغییر دهد</p>
+                </div>
+
+                <div class="card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="card-icon" style="color: var(--danger-color);"><i class="fas fa-times-circle"></i></div>
+                    <h3 class="card-title">اشتباه: ورزش سنگین صبح آزمایش</h3>
+                    <p class="card-text"><strong style="color: var(--accent-color);">✓ درست:</strong> ورزش را به بعد از آزمایش موکول کنید</p>
+                </div>
+
+                <div class="card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="card-icon" style="color: var(--danger-color);"><i class="fas fa-times-circle"></i></div>
+                    <h3 class="card-title">اشتباه: فراموش کردن لیست داروها</h3>
+                    <p class="card-text"><strong style="color: var(--accent-color);">✓ درست:</strong> لیست کامل داروها را بنویسید</p>
+                </div>
+
+                <div class="card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="card-icon" style="color: var(--danger-color);"><i class="fas fa-times-circle"></i></div>
+                    <h3 class="card-title">اشتباه: استرس و نگرانی زیاد</h3>
+                    <p class="card-text"><strong style="color: var(--accent-color);">✓ درست:</strong> آرام باشید، فقط یک آزمایش ساده است</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="section" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-chart-line"></i>
+                آمار و ارقام جالب
+            </h2>
+
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="zoom-in">
+                    <div class="stat-card-icon"><i class="fas fa-vial"></i></div>
+                    <div class="stat-card-number">2B+</div>
+                    <div class="stat-card-label">آزمایش خون سالانه در جهان</div>
+                </div>
+
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-card-icon"><i class="fas fa-percentage"></i></div>
+                    <div class="stat-card-number">70%</div>
+                    <div class="stat-card-label">تصمیمات پزشکی بر اساس آزمایش</div>
+                </div>
+
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-card-icon"><i class="fas fa-exclamation-circle"></i></div>
+                    <div class="stat-card-number">30%</div>
+                    <div class="stat-card-label">نتایج نادرست به دلیل آماده‌سازی ضعیف</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section" id="faq" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-question-circle"></i>
+                سوالات متداول (FAQ)
+            </h2>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>❔ آیا می‌توانم داروهایم را قبل از آزمایش مصرف کنم؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>پاسخ:</strong> بله، معمولاً داروهای ضروری (فشار خون، قلبی) را با کمی آب بنوشید. اما حتماً با پزشک مشورت کنید و لیست داروها را به آزمایشگاه اطلاع دهید.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>❔ اگر به‌طور تصادفی صبح آزمایش چیزی خوردم چه کنم؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>پاسخ:</strong> فوراً با آزمایشگاه تماس بگیرید. احتمالاً باید آزمایش را به روز دیگری موکول کنید زیرا نتایج می‌تواند تحت تأثیر قرار بگیرد.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>❔ آیا مسواک زدن قبل از آزمایش اشکالی دارد؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>پاسخ:</strong> خیر، مسواک زدن بدون خمیردندان مشکلی ندارد. اما از خمیردندان خودداری کنید چون ممکن است مقدار کمی از آن بلعیده شود.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>❔ چند ساعت قبل از آزمایش باید به ورزش نروم؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>پاسخ:</strong> حداقل 24 ساعت قبل از آزمایش‌های کبدی و قلبی از ورزش سنگین پرهیز کنید. ورزش می‌تواند برخی آنزیم‌ها را موقتاً افزایش دهد.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>❔ آیا استرس روی نتایج آزمایش تأثیر دارد؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p><strong>پاسخ:</strong> بله، استرس می‌تواند سطح برخی هورمون‌ها مثل کورتیزول را افزایش دهد. سعی کنید آرام و ریلکس باشید.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Complete Checklist Section -->
+        <section class="section" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-check-double"></i>
+                چک‌لیست جامع قبل از آزمایش
+            </h2>
+
+            <div class="checklist">
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-square"></i></div>
+                    <span>از پزشک دستورالعمل دقیق بگیرید</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-square"></i></div>
+                    <span>لیست داروها را آماده کنید</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-square"></i></div>
+                    <span>شب قبل خواب کافی داشته باشید</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-square"></i></div>
+                    <span>لباس راحت و آستین‌دار بپوشید</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-square"></i></div>
+                    <span>به موقع به آزمایشگاه برسید</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-square"></i></div>
+                    <span>کارت ملی و نسخه پزشک را همراه ببرید</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"><i class="fas fa-square"></i></div>
+                    <span>در صورت نیاز، همراه داشته باشید</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Table -->
+        <section class="section" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-table"></i>
+                جدول مقایسه‌ای سریع آزمایش‌ها
+            </h2>
+
+            <div style="overflow-x: auto;">
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>نام آزمایش</th>
+                            <th>ناشتایی</th>
+                            <th>مدت ناشتایی</th>
+                            <th>نکته ویژه</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>چربی خون</strong></td>
+                            <td>✅ الزامی</td>
+                            <td>12-14 ساعت</td>
+                            <td>پرهیز از چربی شب قبل</td>
+                        </tr>
+                        <tr>
+                            <td><strong>کورتیزول</strong></td>
+                            <td>❌ نیاز نیست</td>
+                            <td>-</td>
+                            <td>زمان نمونه‌گیری مهم است</td>
+                        </tr>
+                        <tr>
+                            <td><strong>B12 و فولات</strong></td>
+                            <td>⭐ توصیه می‌شود</td>
+                            <td>12-14 ساعت</td>
+                            <td>الزامی نیست</td>
+                        </tr>
+                        <tr>
+                            <td><strong>آهن</strong></td>
+                            <td>❌ نیاز نیست</td>
+                            <td>-</td>
+                            <td>سابقه انتقال خون مهم است</td>
+                        </tr>
+                        <tr>
+                            <td><strong>کراتینین</strong></td>
+                            <td>⚠️ بستگی دارد</td>
+                            <td>8-12 ساعت</td>
+                            <td>یا پرهیز از گوشت</td>
+                        </tr>
+                        <tr>
+                            <td><strong>گلوکز ناشتا</strong></td>
+                            <td>✅ الزامی</td>
+                            <td>8-12 ساعت</td>
+                            <td>حداکثر 14 ساعت</td>
+                        </tr>
+                        <tr>
+                            <td><strong>تست بارداری 1h</strong></td>
+                            <td>❌ نیاز نیست</td>
+                            <td>-</td>
+                            <td>1.5 ساعت زمان لازم</td>
+                        </tr>
+                        <tr>
+                            <td><strong>تست بارداری 3h</strong></td>
+                            <td>✅ الزامی</td>
+                            <td>8 ساعت</td>
+                            <td>4 ساعت زمان لازم</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Emergency Contact Section -->
+        <section class="section" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-ambulance"></i>
+                چه زمانی باید با پزشک تماس بگیرید؟
+            </h2>
+
+            <div class="alert alert-danger">
+                <i class="fas fa-exclamation-circle"></i>
+                <div>
+                    <strong>🚨 موارد اضطراری - تماس فوری:</strong>
+                    <ul style="margin-top: 1rem; margin-right: 1.5rem;">
+                        <li>دیابت دارید و ناشتایی باعث تغییر قند خون شد</li>
+                        <li>دارویی مصرف می‌کنید که نمی‌توانید قطع کنید</li>
+                        <li>حامله هستید و حالت تهوع شدید دارید</li>
+                        <li>سابقه کم‌خونی یا غش کردن دارید</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tags Section -->
+        <section class="section" data-aos="fade-up">
+            <h2 class="section-title">
+                <i class="fas fa-tags"></i>
+                برچسب‌ها (Tags)
+            </h2>
+            <div class="tags">
+                <span class="tag">آزمایش خون</span>
+                <span class="tag">ناشتایی قبل از آزمایش</span>
+                <span class="tag">آزمایش آزمایشگاه</span>
+                <span class="tag">آماده سازی آزمایش</span>
+                <span class="tag">Lipid Profile</span>
+                <span class="tag">آزمایش کورتیزول</span>
+                <span class="tag">تست بارداری</span>
+                <span class="tag">آزمایش چربی خون</span>
+                <span class="tag">نکات آزمایش خون</span>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter" data-aos="zoom-in">
+            <h2>🔔 مشترک شوید</h2>
+            <p>برای دریافت آخرین مقالات آزمایشگاهی و نکات سلامتی، ایمیل خود را وارد کنید</p>
+            <form class="newsletter-form">
+                <input type="email" class="newsletter-input" placeholder="ایمیل شما..." required>
+                <button type="submit" class="newsletter-btn">عضویت</button>
+            </form>
+        </section>
+
+        <!-- Final Note -->
+        <div class="alert alert-warning" data-aos="fade-up">
+            <i class="fas fa-exclamation-triangle"></i>
+            <div>
+                <strong>⚠️ تذکر مهم:</strong> این مقاله صرفاً جنبه آموزشی دارد و جایگزین مشاوره پزشکی نیست. همیشه با پزشک خود مشورت کنید.
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3><i class="fas fa-microscope"></i> راهنمای آزمایش</h3>
+                <p>ارائه‌دهنده بهترین اطلاعات آزمایشگاهی و پزشکی برای سلامت شما</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>لینک‌های مفید</h3>
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-left"></i> درباره ما</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-left"></i> خدمات</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-left"></i> بلاگ</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-left"></i> تماس با ما</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>منابع علمی</h3>
+                <ul>
+                    <li><a href="https://www.fda.gov" target="_blank"><i class="fas fa-external-link-alt"></i> FDA</a></li>
+                    <li><a href="https://www.cancer.gov" target="_blank"><i class="fas fa-external-link-alt"></i> National Cancer Institute</a></li>
+                    <li><a href="https://www.testing.com" target="_blank"><i class="fas fa-external-link-alt"></i> Testing.com</a></li>
+                    <li><a href="https://www.labcorp.com" target="_blank"><i class="fas fa-external-link-alt"></i> Labcorp</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>تماس با ما</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> 021-12345678</li>
+                    <li><i class="fas fa-envelope"></i> info@labguide.ir</li>
+                    <li><i class="fas fa-map-marker-alt"></i> تهران، خیابان ولیعصر</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2024 راهنمای آزمایش. تمامی حقوق محفوظ است.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem;">
+                <i class="fas fa-calendar"></i> آخرین به‌روزرسانی: اردیبهشت 1404
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Navbar scroll effect
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const burger = document.querySelector('.burger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        burger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            burger.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                burger.classList.remove('active');
+            });
+        });
+
+        // FAQ Accordion
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                // Close other items
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+                // Toggle current item
+                item.classList.toggle('active');
+            });
+        });
+
+        // Checklist interaction
+        const checklistItems = document.querySelectorAll('.checklist-item');
+        checklistItems.forEach(item => {
+            item.addEventListener('click', () => {
+                item.classList.toggle('checked');
+                const checkbox = item.querySelector('.checkbox');
+                const icon = checkbox.querySelector('i');
+                
+                if (item.classList.contains('checked')) {
+                    checkbox.style.background = 'var(--accent-color)';
+                    icon.style.color = 'white';
+                    icon.className = 'fas fa-check';
+                } else {
+                    checkbox.style.background = '';
+                    icon.style.color = 'var(--accent-color)';
+                    icon.className = 'fas fa-square';
+                }
+            });
+        });
+
+        // Scroll to top button
+        const scrollTopBtn = document.getElementById('scrollTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                scrollTopBtn.classList.add('show');
+            } else {
+                scrollTopBtn.classList.remove('show');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Newsletter form submission
+        const newsletterForm = document.querySelector('.newsletter-form');
+        newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = newsletterForm.querySelector('input').value;
+            
+            // Simulate submission
+            const btn = newsletterForm.querySelector('button');
+            const originalText = btn.textContent;
+            btn.innerHTML = '<span class="loading"></span>';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                alert('✅ با موفقیت عضو خبرنامه شدید!\nایمیل: ' + email);
+                newsletterForm.reset();
+                btn.textContent = originalText;
+                btn.disabled = false;
+            }, 1500);
+        });
+
+        // Progress bar animation
+        const progressBars = document.querySelectorAll('.progress-fill');
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const bar = entry.target;
+                    const width = bar.getAttribute('data-width');
+                    bar.style.width = width;
+                }
+            });
+        }, observerOptions);
+
+        progressBars.forEach(bar => observer.observe(bar));
+
+        // Add reading progress bar
+        const createProgressBar = () => {
+            const progressBar = document.createElement('div');
+            progressBar.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 0%;
+                height: 4px;
+                background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+                z-index: 9999;
+                transition: width 0.1s ease;
+            `;
+            document.body.appendChild(progressBar);
+
+            window.addEventListener('scroll', () => {
+                const windowHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const scrolled = (window.scrollY / windowHeight) * 100;
+                progressBar.style.width = scrolled + '%';
+            });
+        };
+        createProgressBar();
+
+        // Print functionality
+        const addPrintButton = () => {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                const printBtn = document.createElement('button');
+                printBtn.innerHTML = '<i class="fas fa-print"></i> چاپ این بخش';
+                printBtn.style.cssText = `
+                    position: absolute;
+                    top: 1rem;
+                    left: 1rem;
+                    padding: 0.5rem 1rem;
+                    background: white;
+                    border: 2px solid var(--primary-color);
+                    color: var(--primary-color);
+                    border-radius: 8px;
+                    cursor: pointer;
+                    font-family: 'Vazirmatn', sans-serif;
+                    font-weight: 600;
+                    transition: all 0.3s;
+                `;
+                
+                printBtn.addEventListener('mouseover', () => {
+                    printBtn.style.background = 'var(--primary-color)';
+                    printBtn.style.color = 'white';
+                });
+                
+                printBtn.addEventListener('mouseout', () => {
+                    printBtn.style.background = 'white';
+                    printBtn.style.color = 'var(--primary-color)';
+                });
+                
+                printBtn.addEventListener('click', () => {
+                    const content = section.cloneNode(true);
+                    const printWindow = window.open('', '', 'width=800,height=600');
+                    printWindow.document.write(`
+                        <html dir="rtl">
+                        <head>
+                            <title>چاپ</title>
+                            <style>
+                                body { font-family: Tahoma, Arial; padding: 20px; }
+                                table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+                                th, td { border: 1px solid #ddd; padding: 8px; text-align: right; }
+                                th { background-color: #f2f2f2; }
+                            </style>
+                        </head>
+                        <body>${content.innerHTML}</body>
+                        </html>
+                    `);
+                    printWindow.document.close();
+                    printWindow.print();
+                });
+                
+                section.appendChild(printBtn);
+            });
+        };
+
+        // Copy to clipboard functionality
+        const addCopyButtons = () => {
+            const codeBlocks = document.querySelectorAll('.code-block');
+            codeBlocks.forEach(block => {
+                const copyBtn = document.createElement('button');
+                copyBtn.innerHTML = '<i class="fas fa-copy"></i>';
+                copyBtn.style.cssText = `
+                    position: absolute;
+                    top: 10px;
+                    left: 70px;
+                    padding: 5px 10px;
+                    background: rgba(255,255,255,0.1);
+                    border: none;
+                    color: white;
+                    border-radius: 5px;
+                    cursor: pointer;
+                    transition: all 0.3s;
+                `;
+                
+                copyBtn.addEventListener('click', () => {
+                    const code = block.querySelector('code').textContent;
+                    navigator.clipboard.writeText(code).then(() => {
+                        copyBtn.innerHTML = '<i class="fas fa-check"></i>';
+                        setTimeout(() => {
+                            copyBtn.innerHTML = '<i class="fas fa-copy"></i>';
+                        }, 2000);
+                    });
+                });
+                
+                block.appendChild(copyBtn);
+            });
+        };
+        addCopyButtons();
+
+        // Dark mode toggle (bonus feature)
+        const addDarkModeToggle = () => {
+            const toggle = document.createElement('button');
+            toggle.innerHTML = '<i class="fas fa-moon"></i>';
+            toggle.style.cssText = `
+                position: fixed;
+                bottom: 100px;
+                left: 30px;
+                width: 50px;
+                height: 50px;
+                background: var(--dark-color);
+                color: white;
+                border: none;
+                border-radius: 50%;
+                cursor: pointer;
+                font-size: 1.2rem;
+                box-shadow: var(--shadow-lg);
+                transition: all 0.3s;
+                z-index: 998;
+            `;
+            
+            toggle.addEventListener('click', () => {
+                document.body.classList.toggle('dark-mode');
+                if (document.body.classList.contains('dark-mode')) {
+                    toggle.innerHTML = '<i class="fas fa-sun"></i>';
+                } else {
+                    toggle.innerHTML = '<i class="fas fa-moon"></i>';
+                }
+            });
+            
+            document.body.appendChild(toggle);
+        };
+        addDarkModeToggle();
+
+        // Lazy loading for images (if you add images later)
+        const lazyLoadImages = () => {
+            const images = document.querySelectorAll('img[data-src]');
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src;
+                        img.removeAttribute('data-src');
+                        observer.unobserve(img);
+                    }
+                });
+            });
+            
+            images.forEach(img => imageObserver.observe(img));
+        };
+
+        // Console Easter Egg
+        console.log('%c🔬 راهنمای آزمایش', 'color: #667eea; font-size: 24px; font-weight: bold;');
+        console.log('%cاگر برنامه‌نویس هستید و می‌خواهید با ما همکاری کنید، به info@labguide.ir ایمیل بزنید!', 'color: #764ba2; font-size: 14px;');
+
+        // Performance monitoring
+        window.addEventListener('load', () => {
+            const loadTime = performance.now();
+            console.log(`⚡ صفحه در ${(loadTime / 1000).toFixed(2)} ثانیه بارگذاری شد`);
+        });
+    </script>
+
+</body>
+</html>
